@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Aesthetic "midnight aurora" wallpaper, drawn entirely with vectors so it stays
+  crisp on any screen and ships no binary asset. A deep night-blue base with two
+  soft, offset radial glows (cool cyan top-right, violet bottom-left) for depth.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base: deep diagonal dusk gradient. -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#0A0E24"
+                android:centerColor="#0E1330"
+                android:endColor="#05060F" />
+        </shape>
+    </item>
+
+    <!-- Cool glow, upper-right. -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.82"
+                android:centerY="0.14"
+                android:gradientRadius="75%p"
+                android:startColor="#3322D3EE"
+                android:endColor="#0022D3EE" />
+        </shape>
+    </item>
+
+    <!-- Violet glow, lower-left. -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.16"
+                android:centerY="0.9"
+                android:gradientRadius="80%p"
+                android:startColor="#387C3AED"
+                android:endColor="#007C3AED" />
+        </shape>
+    </item>
+
+</layer-list>

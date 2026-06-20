@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+drawable default_wallpaper
+id blockBody
+id debugText
+id homeBtn
+id pager
+id setupBtn
+id slideHintApps
+id slideHintEmerg
+id wallpaper
+layout activity_block
+layout activity_home
+string app_name
+style Theme.FocusLauncher
+xml device_admin

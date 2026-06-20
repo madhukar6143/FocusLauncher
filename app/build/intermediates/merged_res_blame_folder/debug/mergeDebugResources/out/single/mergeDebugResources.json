@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-debug-32:\\layout_activity_block.xml.flat",
+        "source": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-main-34:\\layout\\activity_block.xml"
+    },
+    {
+        "merged": "com.marshall.focuslauncher.app-debug-32:/layout_activity_block.xml.flat",
+        "source": "com.marshall.focuslauncher.app-main-34:/layout/activity_block.xml"
+    },
+    {
+        "merged": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-debug-32:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-main-34:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-debug-32:\\xml_device_admin.xml.flat",
+        "source": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-main-34:\\xml\\device_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-debug-32:\\drawable_default_wallpaper.xml.flat",
+        "source": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-main-34:\\drawable\\default_wallpaper.xml"
+    }
+]

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/default_wallpaper"
+    android:padding="32dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blocked"
+        android:textColor="#FFFFFF"
+        android:textSize="34sp"
+        android:textStyle="bold"/>
+    <TextView
+        android:id="@+id/blockBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#DDDDDD"
+        android:textSize="16sp"
+        android:paddingTop="12dp"
+        android:paddingBottom="28dp"/>
+    <Button
+        android:id="@+id/homeBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back to home"/>
+</LinearLayout>

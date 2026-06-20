@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.marshall.focuslauncher.app-mergeDebugResources-31:/layout/activity_block.xml",
+        "source": "com.marshall.focuslauncher.app-main-34:/layout/activity_block.xml"
+    },
+    {
+        "merged": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-mergeDebugResources-31:\\layout\\activity_block.xml",
+        "source": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-main-34:\\layout\\activity_block.xml"
+    },
+    {
+        "merged": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-mergeDebugResources-31:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\madhu\\.gradle\\daemon\\8.7\\com.marshall.focuslauncher.app-main-34:\\layout\\activity_home.xml"
+    }
+]
